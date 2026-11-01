@@ -1,0 +1,24 @@
+[
+  {
+    "id": "frontend",
+    "title": { "en": "Frontend essentials", "fa": "مهارت‌های فرانت‌اند" },
+    "skills": [
+      { "name": "HTML5", "icon": "html", "color": "#e96036" },
+      { "name": "CSS3", "icon": "css", "color": "#488fe8" },
+      { "name": "JavaScript", "icon": "js", "color": "#e7b400" },
+      { "name": "React", "icon": "react", "color": "#39aada" },
+      { "name": "TypeScript", "icon": "ts", "color": "#4285dc" }
+    ]
+  },
+  {
+    "id": "workflow",
+    "title": { "en": "Tools & workflow", "fa": "ابزارها و روند کار" },
+    "skills": [
+      { "name": "Git", "icon": "git", "color": "#e75d4d" },
+      { "name": "GitHub", "icon": "github", "color": "#9669ed" },
+      { "name": "Figma", "icon": "figma", "color": "#b16dea" },
+      { "name": "Vite", "icon": "vite", "color": "#9e6bff" },
+      { "name": "Responsive UI", "icon": "responsive", "color": "#31a48b" }
+    ]
+  }
+]

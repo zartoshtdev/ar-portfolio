@@ -1,0 +1,25 @@
+node_modules/
+dist/
+.vite/
+.env*
+!.env.example
+.DS_Store
+*.log
+.preview-local/
+
+# AR Portfolio
+node_modules/
+dist/
+.netlify/
+.vite/
+coverage/
+backup-*/
+backup_*/
+.env
+.env.*
+!.env.example
+*.log
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db

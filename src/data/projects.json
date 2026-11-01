@@ -1,0 +1,50 @@
+[
+  {
+    "id": "nebula-dashboard",
+    "number": "01",
+    "sample": true,
+    "category": "web",
+    "art": "dashboard",
+    "title": { "en": "Nebula Dashboard", "fa": "داشبورد نبولا" },
+    "description": {
+      "en": "A concept for an elegant analytics workspace, where useful data meets thoughtful visual design.",
+      "fa": "یک طرح نمایشی برای داشبورد تحلیل داده، جایی که اطلاعات کاربردی و طراحی دقیق به هم می‌رسند."
+    },
+    "stack": ["React", "TypeScript", "CSS"],
+    "github": "",
+    "demo": "",
+    "image": ""
+  },
+  {
+    "id": "orbit-store",
+    "number": "02",
+    "sample": true,
+    "category": "ui",
+    "art": "commerce",
+    "title": { "en": "Orbit Commerce", "fa": "فروشگاه اوربیت" },
+    "description": {
+      "en": "A storefront concept with striking product visuals and a focused shopping experience.",
+      "fa": "یک طرح نمایشی فروشگاهی با نمایش چشمگیر محصول و تجربه خرید ساده و متمرکز."
+    },
+    "stack": ["JavaScript", "UI Design", "CSS"],
+    "github": "",
+    "demo": "",
+    "image": ""
+  },
+  {
+    "id": "motion-playground",
+    "number": "03",
+    "sample": true,
+    "category": "creative",
+    "art": "motion",
+    "title": { "en": "Motion Playground", "fa": "آزمایشگاه حرکت" },
+    "description": {
+      "en": "An interactive motion-study concept exploring playful transitions and expressive interfaces.",
+      "fa": "یک طرح نمایشی برای تجربه انیمیشن‌ها، انتقال‌های خلاقانه و رابط‌های تعاملی."
+    },
+    "stack": ["Animation", "JavaScript", "CSS"],
+    "github": "",
+    "demo": "",
+    "image": ""
+  }
+]

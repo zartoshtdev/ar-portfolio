@@ -1,0 +1,41 @@
+{
+  "brand": "AR",
+  "displayName": {
+    "en": "Your Name",
+    "fa": "نام شما"
+  },
+  "role": {
+    "en": "Frontend Developer",
+    "fa": "توسعه‌دهنده فرانت‌اند"
+  },
+  "motto": "Welcome to the New Era of Frontend Development.",
+  "location": {
+    "en": "Available worldwide",
+    "fa": "آماده همکاری از هر نقطه جهان"
+  },
+  "aboutIntro": {
+    "en": "Creative ideas deserve thoughtful interfaces. This is the space for your story, your process, and the things you love to build.",
+    "fa": "ایده‌های خلاقانه شایسته رابط‌های کاربری دقیق و زیبا هستند. اینجا فضایی برای داستان تو، روش کارت و چیزهایی است که عاشق ساختنشان هستی."
+  },
+  "aboutMarkdown": {
+    "en": "## A little about me\nThis introduction is **sample content**. Replace it with your own background, interests, experience, and goals inside `src/data/profile.json`.\n\n## How I like to work\n- Craft interfaces that feel clear and intuitive.\n- Pay attention to performance, responsiveness, and accessibility.\n- Keep learning and experimenting with new ideas.",
+    "fa": "## کمی درباره من\nاین معرفی **متن نمونه** است. بعداً سوابق، علاقه‌مندی‌ها، تجربه و هدف‌های خودت را در فایل `src/data/profile.json` جایگزین می‌کنیم.\n\n## رویکرد من\n- طراحی رابط‌هایی واضح و خوش‌حس.\n- توجه به سرعت، واکنش‌گرایی و دسترس‌پذیری.\n- یادگیری و آزمودن ایده‌های تازه."
+  },
+  "focus": [
+    {
+      "icon": "sparkles",
+      "title": { "en": "Design-minded", "fa": "نگاه طراحی‌محور" },
+      "description": { "en": "Every small interaction matters.", "fa": "هر تعامل کوچک اهمیت دارد." }
+    },
+    {
+      "icon": "code",
+      "title": { "en": "Built with care", "fa": "ساخت دقیق" },
+      "description": { "en": "Clean structures, smooth experiences.", "fa": "ساختار تمیز و تجربه روان." }
+    },
+    {
+      "icon": "zap",
+      "title": { "en": "Always exploring", "fa": "همیشه در حال کشف" },
+      "description": { "en": "Curiosity powers what comes next.", "fa": "کنجکاوی موتور حرکت رو به جلوست." }
+    }
+  ]
+}

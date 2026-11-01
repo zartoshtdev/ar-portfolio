@@ -1,0 +1,42 @@
+[
+  {
+    "id": "github",
+    "name": "GitHub",
+    "handle": "@your-username",
+    "url": "",
+    "description": { "en": "Code, experiments & repositories", "fa": "کدها، تجربه‌ها و مخزن‌های پروژه" },
+    "accent": "#9c80ff"
+  },
+  {
+    "id": "linkedin",
+    "name": "LinkedIn",
+    "handle": "your-profile",
+    "url": "",
+    "description": { "en": "Work, collaborations & career", "fa": "همکاری‌ها و مسیر حرفه‌ای" },
+    "accent": "#3b95e8"
+  },
+  {
+    "id": "telegram",
+    "name": "Telegram",
+    "handle": "@your-handle",
+    "url": "",
+    "description": { "en": "Say hello and stay in touch", "fa": "ارتباط و گفت‌وگو" },
+    "accent": "#46a5dc"
+  },
+  {
+    "id": "instagram",
+    "name": "Instagram",
+    "handle": "@your-handle",
+    "url": "",
+    "description": { "en": "Visual notes & creative moments", "fa": "یادداشت‌های تصویری و ایده‌های خلاقانه" },
+    "accent": "#e16491"
+  },
+  {
+    "id": "email",
+    "name": "Email",
+    "handle": "your@email.com",
+    "url": "",
+    "description": { "en": "For ideas, projects and conversations", "fa": "برای ایده‌ها، پروژه‌ها و گفت‌وگو" },
+    "accent": "#e6a45f"
+  }
+]
