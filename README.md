@@ -14,14 +14,14 @@
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.9-3178C6?style=for-the-badge\&logo=typescript\&logoColor=white)](https://www.typescriptlang.org/)
 [![Vite](https://img.shields.io/badge/Vite-7-646CFF?style=for-the-badge\&logo=vite\&logoColor=white)](https://vite.dev/)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-06B6D4?style=for-the-badge\&logo=tailwindcss\&logoColor=white)](https://tailwindcss.com/)
+[![Live Demo](https://img.shields.io/badge/🌐_LIVE_DEMO-VISIT_WEBSITE-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)](https://phenomenal-paletas-c11d4d.netlify.app/)
 
 <br />
 
 <img src="https://skillicons.dev/icons?i=react,ts,vite,tailwind,html,css,git,github,netlify&theme=dark" alt="React, TypeScript, Vite, Tailwind CSS, HTML5, CSS3, Git, GitHub and Netlify" />
 
 <br /><br />
-
-[Explore the Code](https://github.com/zartoshtdev/ar-portfolio) · [Features](#-features) · [Getting Started](#-getting-started) · [Deployment](#-deployment)
+[🌐 Live Demo](https://phenomenal-paletas-c11d4d.netlify.app/) · [Explore the Code](https://github.com/zartoshtdev/ar-portfolio) · [Features](#-features) · [Getting Started](#-getting-started) · [Deployment](#-deployment)
 
 </div>
 
@@ -163,7 +163,13 @@ The repository includes `netlify.toml` and is ready to be connected to Netlify.
 
 After connecting the repository, future pushes to `main` can trigger new deployments at the **same site address**.
 
-**Live site:** Coming soon — the first Netlify deployment is next.
+### 🌐 Live Website
+
+**AR Portfolio is officially live!**
+
+🚀 **[Explore the Interactive Portfolio](https://phenomenal-paletas-c11d4d.netlify.app/)**
+
+Experience three immersive worlds powered by React, TypeScript, and Canvas.
 
 ## 💡 The Philosophy
 
