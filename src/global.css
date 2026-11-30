@@ -1,4 +1,94 @@
 @import "tailwindcss";
-@import "./styles/legacy.css";
-@import "./styles/enhancements.css";
-/* Stage 2: original CSS is intentionally preserved. */
+@source "./lib/twClasses.ts";
+/* Global tokens, resets and complex animations */
+:root{color-scheme:light;--bg:#f7f7f4;--surface:rgba(255,255,255,.78);--surface-solid:#ffffff;--surface-muted:#f0efed;--text:#232330;--muted:#89899a;--subtle:#606174;--border:rgba(37,37,53,.10);--border-strong:rgba(37,37,53,.18);--accent:#7956e9;--accent-strong:#6140ca;--accent-soft:rgba(121,86,233,.095);--accent-contrast:#fff;--shadow:0 24px 72px rgba(32,29,54,.075);--font-main:'Inter','Segoe UI',Arial,sans-serif;--font-display:'Inter','Arial',sans-serif;--font-mono:'SFMono-Regular',Consolas,'Liberation Mono',monospace;--radius-lg:25px;--radius-md:18px;--animation-ease:cubic-bezier(.2,.8,.2,1);--page-width:1380px}
+html[data-theme=github]{color-scheme:dark;--bg:#0d0b16;--surface:rgba(28,24,42,.82);--surface-solid:#191525;--surface-muted:#242035;--text:#f7f2ff;--muted:#a59cb6;--subtle:#c5bcd4;--border:rgba(200,177,255,.14);--border-strong:rgba(198,163,255,.26);--accent:#b18cff;--accent-strong:#d2baff;--accent-soft:rgba(176,132,255,.13);--accent-contrast:#14101e;--shadow:0 24px 78px rgba(0,0,0,.36)}
+html[data-theme=mario]{color-scheme:light;--bg:#83c9f2;--surface:#fff8df;--surface-solid:#fffaf0;--surface-muted:#ffe8a6;--text:#312b45;--muted:#5d6574;--subtle:#454058;--border:#322c4b;--border-strong:#322c4b;--accent:#e74b4d;--accent-strong:#c73337;--accent-soft:#fff0ac;--accent-contrast:#fff9e6;--shadow:8px 8px 0 #342c4b;--radius-lg:3px;--radius-md:3px}
+*{box-sizing:border-box}
+*::before{box-sizing:border-box}
+*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;min-width:320px;overflow-x:hidden;background:var(--bg);color:var(--text);font-family:var(--font-main);font-size:15px;line-height:1.55;transition:background .6s ease,color .45s ease}
+html[lang=fa] body{font-family:'Vazirmatn','Noto Sans Arabic',Tahoma,system-ui,sans-serif;line-height:1.75}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+button:disabled{cursor:not-allowed}
+button{-webkit-tap-highlight-color:transparent}
+a{-webkit-tap-highlight-color:transparent}
+button:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
+a:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
+[role="slider"]:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
+button svg{flex-shrink:0}
+a svg{flex-shrink:0}
+img{display:block;max-width:100%}
+::selection{background:var(--accent);color:var(--accent-contrast)}
+#app{isolation:isolate}
+body.is-mario{padding-bottom:94px}
+@media (hover:none){.destination-card:hover{transform:none}}
+@media (hover:none){.project-card:hover{transform:none}}
+@media (hover:none){.social-card.social-enabled:hover{transform:none}}
+@media (prefers-reduced-motion:reduce){*{animation-duration:.001ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.001ms!important}}
+@media (prefers-reduced-motion:reduce){*::before{animation-duration:.001ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.001ms!important}}
+@media (prefers-reduced-motion:reduce){*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.001ms!important}}
+:root{--shimmer:0}
+#root{isolation:isolate}
+@media (hover: hover){.site-header .language-switch button:hover{transform:translateY(-1px)}}
+@media (hover: hover){.site-header .language-switch button:not(.selected):hover{background:var(--accent-soft)}}
+@media (hover: hover) and (pointer: fine){.floating-gear-trigger:hover{transform:translateY(-2px) scale(1.04)}}
+@media (hover: hover) and (pointer: fine){.floating-gear-panel-close:hover{background:var(--accent);color:var(--accent-contrast);transform:rotate(90deg);border-color:var(--accent)}}
+body.is-mario{padding-bottom:0!important}
+html{scroll-padding-top:96px}
+@media (max-width: 790px){html{scroll-padding-top:82px}}
+@media (max-width: 620px){html{scroll-padding-top:78px}}
+html[data-theme=light]{--muted:#605d70;--subtle:#4c495d}
+html[data-theme=github]{--muted:#c3b7d5;--subtle:#ddd4eb}
+html[data-theme=mario]{--muted:#494357;--subtle:#3e374e}
+body{-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+html[lang=fa] body{font-family:"Vazirmatn",
+        "Noto Sans Arabic",
+        Tahoma,
+        "Segoe UI",
+        sans-serif;font-size:16px;font-weight:500;line-height:1.95;font-synthesis:weight}
+@keyframes logo-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-11px)}}
+@keyframes halo-spin{to{transform:rotate(360deg)}}
+@keyframes orbit-rotate{to{transform:translate(-50%,-50%) rotate(360deg)}}
+@keyframes orbit-rotate-reverse{to{transform:translate(-50%,-50%) rotate(-360deg)}}
+@keyframes pixel-pop{50%{transform:translateY(-20px)}}
+@keyframes theme-wash{0%{filter:contrast(.84) brightness(1.08)}45%{filter:contrast(1.07) brightness(1.02)}100%{filter:none}}
+@keyframes world-label{0%{opacity:0;transform:translate(-50%,20px) scale(.87)}15%,72%{opacity:1;transform:translate(-50%,0) scale(1)}100%{opacity:0;transform:translate(-50%,-17px) scale(1.04)}}
+@keyframes orbit-rotate-static{to{transform:rotate(360deg)}}
+@keyframes game-scene-move{0%{transform:translateX(110%)}100%{transform:translateX(-120%)}}
+@keyframes game-cloud-drift{0%{translate:100vw 0}100%{translate:-110vw 0}}
+@keyframes runner-jump{0%,29%,65%,100%{transform:translateY(0)}40%,50%{transform:translateY(-25px)}}
+@keyframes runner-pace{to{transform:translateY(-2px) scaleX(.96)}}
+@keyframes coin-bob{50%{transform:translateY(-8px)}}
+@keyframes react-page-enter {from{opacity:0;transform:translateY(20px);filter:blur(9px)}to{opacity:1;transform:translateY(0);filter:blur(0)}}
+@keyframes react-page-exit {to{opacity:0;transform:translateY(-9px);filter:blur(4px)}}
+@keyframes code-page-enter {from{opacity:0;transform:scale(.982);filter:blur(12px)}to{opacity:1;transform:scale(1);filter:blur(0)}}
+@keyframes pixel-page-enter {from{opacity:0;transform:translateX(48px)}to{opacity:1;transform:translateX(0)}}
+@keyframes pixel-page-exit {to{opacity:0;transform:translateX(-40px)}}
+@keyframes ar-safe-theme-transition {
+    0% {
+        opacity: .94;
+    }
+
+    60% {
+        opacity: .99;
+    }
+
+    100% {
+        opacity: 1;
+    }
+}
+
+
+/* AR-GRADIENT-TEXT-FIX
+   Preserve gradient text clipping in Light and GitHub.
+   Mario styling remains untouched.
+*/
+html[data-theme="light"] .hero-statement h1 span,
+html[data-theme="github"] .hero-statement h1 span,
+html[data-theme="github"] .page-heading em {
+    -webkit-background-clip: text;
+    background-clip: text;
+}
