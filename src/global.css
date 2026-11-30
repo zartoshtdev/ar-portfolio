@@ -323,6 +323,27 @@ html[lang=fa] body {
   font-synthesis: weight;
 }
 
+/* RTL-RETURN-GEAR-SPACE-V1 */
+/*
+ * Responsive RTL navigation:
+ * Keep the "Back to Home" link away from the fixed gear trigger.
+ *
+ * The gear stays in its original position.
+ * Only the Persian back link receives additional inline spacing.
+ */
+
+@media (max-width: 1280px) {
+  html[lang="fa"] .interior-page .return-link {
+    margin-inline-start: clamp(16px, calc(96px - 6vw), 48px);
+  }
+}
+
+@media (max-width: 790px) {
+  html[lang="fa"] .interior-page .return-link {
+    margin-inline-start: 64px;
+  }
+}
+
 /* Motion keyframes */
 
 /* AR-DOCS-2026 | 07 NAMED ANIMATION KEYFRAMES
