@@ -528,3 +528,20 @@ html[data-theme="github"] .page-heading em {
   -webkit-background-clip: text;
   background-clip: text;
 }
+
+/* ZARTOSHT-LIGHT-CREDENTIALS-BUTTON-V1 */
+/* Keep GitHub and Mario button styling unchanged. */
+
+html[data-theme="light"]
+.about-credentials-section .credentials-cta {
+  background: var(--accent);
+  color: #ffffff;
+  border-color: var(--accent);
+  box-shadow: 0 9px 24px rgba(121, 86, 233, 0.22);
+}
+
+html[data-theme="light"]
+.about-credentials-section .credentials-cta:hover {
+  background: var(--accent-strong);
+  border-color: var(--accent-strong);
+}

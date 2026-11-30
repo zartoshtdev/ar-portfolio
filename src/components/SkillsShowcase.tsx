@@ -124,7 +124,18 @@ export default function SkillsShowcase() {
             type="button"
             aria-expanded={expanded}
             aria-controls="portfolio-skills-grid"
-            onClick={() => setExpanded(value => !value)}
+            onClick={() => {
+              if (expanded) {
+                // Return to the skills heading before shrinking the page.
+                document.querySelector<HTMLElement>('.skills-section')
+                  ?.scrollIntoView({
+                    behavior: 'instant' as ScrollBehavior,
+                    block: 'start',
+                  });
+              }
+
+              setExpanded(value => !value);
+            }}
             className="min-h-[46px] rounded-[var(--radius-md)] border border-[var(--border-strong)] bg-[var(--surface)] px-[23px] text-[13px] font-extrabold text-[var(--text)] transition-colors hover:bg-[var(--accent-soft)] focus-visible:outline-[3px] focus-visible:outline-[var(--accent)] [html[data-theme=mario]_&]:rounded-[3px] [html[data-theme=mario]_&]:border-[3px] [html[data-theme=mario]_&]:border-[#342c48] [html[data-theme=mario]_&]:bg-[#ffdc76]"
           >
             {lang === 'fa'
