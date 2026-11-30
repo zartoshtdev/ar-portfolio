@@ -1,6 +1,8 @@
 /* AR Portfolio: theme tokens, reset, accessibility and animations. */
 
-/* 01. Tailwind entry and dynamic utility discovery */
+/* AR-DOCS-2026 | 01 TAILWIND ENTRY
+ * Tailwind v4 generates component utilities. The source directive includes dynamic classes.
+ */
 
 @import "tailwindcss";
 
@@ -10,6 +12,9 @@
 
 /* Theme design tokens and overrides (order preserved) */
 
+/* AR-DOCS-2026 | 02 THEME DESIGN TOKENS
+ * Light defines shared variables; GitHub and Mario override only their own values.
+ */
 :root {
   color-scheme: light;
   --bg: #f7f7f4;
@@ -35,6 +40,7 @@
   --page-width: 1380px;
 }
 
+/* GitHub palette inherits all unspecified Light theme tokens. */
 html[data-theme=github] {
   color-scheme: dark;
   --bg: #0d0b16;
@@ -53,6 +59,7 @@ html[data-theme=github] {
   --shadow: 0 24px 78px rgba(0,0,0,.36);
 }
 
+/* Mario palette uses hard shadows and pixel-shaped corners. */
 html[data-theme=mario] {
   color-scheme: light;
   --bg: #83c9f2;
@@ -73,6 +80,9 @@ html[data-theme=mario] {
   --radius-md: 3px;
 }
 
+/* AR-DOCS-2026 | 03 GLOBAL BASE AND ACCESSIBILITY
+ * Document defaults, RTL font selection, focus rings and browser interaction.
+ */
 * {
   box-sizing: border-box;
 }
@@ -170,6 +180,9 @@ body.is-mario {
   padding-bottom: 94px;
 }
 
+/* AR-DOCS-2026 | 04 TOUCH POINTER FALLBACK
+ * Disable sticky hover transforms on devices without a hover pointer.
+ */
 @media (hover:none) {
   .destination-card:hover {
     transform: none;
@@ -188,6 +201,9 @@ body.is-mario {
   }
 }
 
+/* AR-DOCS-2026 | 05 REDUCED MOTION
+ * Respect operating-system preference while preserving essential functionality.
+ */
 @media (prefers-reduced-motion:reduce) {
   * {
     animation-duration: .001ms !important;
@@ -217,6 +233,9 @@ body.is-mario {
 
 /* Theme design tokens and overrides (order preserved) */
 
+/* AR-DOCS-2026 | 06 MIGRATION COMPATIBILITY
+ * These ordered overrides preserve theme visuals; do not reorder without regression tests.
+ */
 :root {
   --shimmer: 0;
 }
@@ -306,6 +325,9 @@ html[lang=fa] body {
 
 /* Motion keyframes */
 
+/* AR-DOCS-2026 | 07 NAMED ANIMATION KEYFRAMES
+ * Keep names stable while referenced by the Tailwind-powered components.
+ */
 @keyframes logo-float {
   0%,100% {
     transform: translateY(0);
