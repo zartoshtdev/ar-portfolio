@@ -1,3 +1,4 @@
+import { tw } from "../lib/twClasses";
 import type React from 'react';
 
 const shapes: Record<string, string> = {
@@ -47,7 +48,7 @@ interface IconProps {
 
 export default function Icon({ name, size = 20, className = '' }: IconProps) {
   if (name === 'mushroom') return (
-    <svg className={`icon icon-mushroom ${className}`} width={size} height={size} viewBox="0 0 24 24" shapeRendering="crispEdges" aria-hidden="true">
+    <svg className={tw(`icon icon-mushroom ${className}`)} width={size} height={size} viewBox="0 0 24 24" shapeRendering="crispEdges" aria-hidden="true">
       <path fill="#e6464d" d="M7 3h10v2h3v3h2v6H2V8h2V5h3z" />
       <path fill="#fff8e9" d="M8 5h3v4H8zM16 7h3v4h-3zM4 11h3v3H4zM17 11h3v3h-3z" />
       <path fill="#fff1c9" d="M5 14h14v4h-3v3H8v-3H5z" />
@@ -55,11 +56,11 @@ export default function Icon({ name, size = 20, className = '' }: IconProps) {
     </svg>
   );
   // The paths here are authored in this repository, never interpolated from JSON.
-  return <svg className={`icon ${className}`} width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" dangerouslySetInnerHTML={{ __html: shapes[name] ?? shapes.sparkles }} />;
+  return <svg className={tw(`icon ${className}`)} width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" dangerouslySetInnerHTML={{ __html: shapes[name] ?? shapes.sparkles }} />;
 }
 
 export function SkillIcon({ name, color }: { name: string; color?: string }) {
   const safeColor = /^#[0-9a-fA-F]{3,8}$/.test(color ?? '') ? color : '#8b67ee';
   const labels: Record<string,string> = { html: '5', css: '3', js: 'JS', ts: 'TS', vite: 'V' };
-  return <span className="skill-icon" style={{ color: safeColor }}>{name in shapes ? <Icon name={name} size={24} /> : <span className="tech-letter" style={{ '--tech-color': safeColor } as React.CSSProperties}>{labels[name] ?? '✦'}</span>}</span>;
+  return <span className={"skill-icon w-[23px] h-[23px] grid [place-items:center]"} style={{ color: safeColor }}>{name in shapes ? <Icon name={name} size={24} /> : <span className={"tech-letter [font:900_13px_var(--font-mono)] tracking-[-.1em] [color:var(--tech-color)]"} style={{ '--tech-color': safeColor } as React.CSSProperties}>{labels[name] ?? '✦'}</span>}</span>;
 }

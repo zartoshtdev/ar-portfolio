@@ -1,0 +1,4 @@
+@import "tailwindcss";
+@import "./styles/legacy.css";
+@import "./styles/enhancements.css";
+/* Stage 2: original CSS is intentionally preserved. */
