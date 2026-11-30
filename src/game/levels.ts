@@ -1,4 +1,5 @@
 import type { Level } from './types';
+import { BONUS_LEVELS } from './bonusLevels';
 export const LEVELS: Level[] = [
   {
     name: 'SUNNY MEADOW',
@@ -148,3 +149,13 @@ export const LEVELS: Level[] = [
     ]
   }
 ];
+
+// Keep the original fortress playable during seven-stage autoplay.
+LEVELS[2].flames = [
+  { x: 1150, offset: 0.8 },
+  { x: 1650, offset: 2.4 },
+  { x: 2450, offset: 4.1 }
+];
+
+// Append the four additional levels.
+LEVELS.push(...BONUS_LEVELS);

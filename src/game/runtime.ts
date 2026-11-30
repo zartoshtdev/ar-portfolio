@@ -20,6 +20,7 @@ import { registerTerrain } from './terrain';
 import { registerEnemies } from './enemies';
 import { registerHero } from './hero';
 import { registerFrame } from './frame';
+import { registerBaseWorlds } from './baseWorlds';
 
 export function startMarioGame(
   target: HTMLCanvasElement,
@@ -88,6 +89,7 @@ export function startMarioGame(
   registerEnemies(g);
   registerHero(g);
   registerFrame(g);
+  registerBaseWorlds(g);
 
   g.resize = () => {
     const r = target.getBoundingClientRect();

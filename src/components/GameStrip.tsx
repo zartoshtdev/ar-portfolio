@@ -88,7 +88,7 @@ export default function GameStrip() {
       >
 
         <span>
-          WORLD 1-{hud.stage}
+          {hud.stage <= 3 ? `WORLD 1-${hud.stage}` : `BASE ${hud.stage - 3}/4`}
         </span>
 
         <span>
