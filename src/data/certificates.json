@@ -1,1 +1,20 @@
-[]
+[
+  {
+    "id": "rashed-frontend-developer",
+    "title": {
+      "en": "Frontend Developer",
+      "fa": "توسعه‌دهنده فرانت‌اند"
+    },
+    "issuer": {
+      "en": "Rashed IT Academy",
+      "fa": "آکادمی فناوری اطلاعات راشد"
+    },
+    "date": "2026-11-19",
+    "description": {
+      "en": "Certificate of Completion for a comprehensive Frontend Development course at Rashed IT Academy. The course covers HTML5, CSS3, JavaScript, TypeScript and React, from web development fundamentals to modern, responsive and component-based user interfaces.",
+      "fa": "گواهینامه پایان دوره جامع توسعه فرانت‌اند از آکادمی فناوری اطلاعات راشد؛ شامل آموزش HTML5، CSS3، JavaScript، TypeScript و React، از مبانی توسعه وب تا طراحی و پیاده‌سازی رابط‌های کاربری مدرن، تعاملی، واکنش‌گرا و مبتنی بر کامپوننت."
+    },
+    "image": "/certificates/rashed-frontend-developer.png",
+    "file": "/certificates/rashed-frontend-developer.png"
+  }
+]
