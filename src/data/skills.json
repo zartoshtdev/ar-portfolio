@@ -1,24 +1,513 @@
 [
-  {
-    "id": "frontend",
-    "title": { "en": "Frontend essentials", "fa": "مهارت‌های فرانت‌اند" },
-    "skills": [
-      { "name": "HTML5", "icon": "html", "color": "#e96036" },
-      { "name": "CSS3", "icon": "css", "color": "#488fe8" },
-      { "name": "JavaScript", "icon": "js", "color": "#e7b400" },
-      { "name": "React", "icon": "react", "color": "#39aada" },
-      { "name": "TypeScript", "icon": "ts", "color": "#4285dc" }
-    ]
-  },
-  {
-    "id": "workflow",
-    "title": { "en": "Tools & workflow", "fa": "ابزارها و روند کار" },
-    "skills": [
-      { "name": "Git", "icon": "git", "color": "#e75d4d" },
-      { "name": "GitHub", "icon": "github", "color": "#9669ed" },
-      { "name": "Figma", "icon": "figma", "color": "#b16dea" },
-      { "name": "Vite", "icon": "vite", "color": "#9e6bff" },
-      { "name": "Responsive UI", "icon": "responsive", "color": "#31a48b" }
-    ]
-  }
+    {
+        "id":  "frontend",
+        "title":  {
+                      "en":  "Frontend fundamentals",
+                      "fa":  "مبانی فرانت‌اند"
+                  },
+        "skills":  [
+                       {
+                           "name":  "HTML5",
+                           "icon":  "tech:html5"
+                       },
+                       {
+                           "name":  "CSS3",
+                           "icon":  "tech:css"
+                       },
+                       {
+                           "name":  "JavaScript",
+                           "icon":  "tech:javascript"
+                       },
+                       {
+                           "name":  "TypeScript",
+                           "icon":  "tech:typescript"
+                       },
+                       {
+                           "name":  "React",
+                           "icon":  "tech:react"
+                       },
+                       {
+                           "name":  "Responsive Design",
+                           "icon":  "mark:RWD"
+                       },
+                       {
+                           "name":  "Flexbox",
+                           "icon":  "tech:css"
+                       },
+                       {
+                           "name":  "CSS Grid",
+                           "icon":  "tech:css"
+                       }
+                   ]
+    },
+    {
+        "id":  "frameworks",
+        "title":  {
+                      "en":  "React frameworks and routing",
+                      "fa":  "فریم‌ورک‌ها و مسیریابی"
+                  },
+        "skills":  [
+                       {
+                           "name":  "Next.js",
+                           "icon":  "tech:nextdotjs"
+                       },
+                       {
+                           "name":  "React Router",
+                           "icon":  "tech:reactrouter"
+                       },
+                       {
+                           "name":  "TanStack Router",
+                           "icon":  "tech:tanstack"
+                       },
+                       {
+                           "name":  "Vite",
+                           "icon":  "tech:vite"
+                       }
+                   ]
+    },
+    {
+        "id":  "react",
+        "title":  {
+                      "en":  "Modern React capabilities",
+                      "fa":  "قابلیت‌های مدرن ری‌اکت"
+                  },
+        "skills":  [
+                       {
+                           "name":  "React Hooks",
+                           "icon":  "tech:react"
+                       },
+                       {
+                           "name":  "Custom Hooks",
+                           "icon":  "tech:react"
+                       },
+                       {
+                           "name":  "Context API",
+                           "icon":  "tech:react"
+                       },
+                       {
+                           "name":  "Suspense",
+                           "icon":  "tech:react"
+                       },
+                       {
+                           "name":  "Lazy Loading",
+                           "icon":  "tech:react"
+                       },
+                       {
+                           "name":  "Code Splitting",
+                           "icon":  "tech:react"
+                       },
+                       {
+                           "name":  "Error Boundaries",
+                           "icon":  "tech:react"
+                       },
+                       {
+                           "name":  "React Server Components",
+                           "icon":  "tech:react"
+                       },
+                       {
+                           "name":  "Server Actions",
+                           "icon":  "tech:react"
+                       },
+                       {
+                           "name":  "React Compiler",
+                           "icon":  "tech:react"
+                       },
+                       {
+                           "name":  "useTransition",
+                           "icon":  "tech:react"
+                       },
+                       {
+                           "name":  "useDeferredValue",
+                           "icon":  "tech:react"
+                       },
+                       {
+                           "name":  "useActionState",
+                           "icon":  "tech:react"
+                       },
+                       {
+                           "name":  "useOptimistic",
+                           "icon":  "tech:react"
+                       },
+                       {
+                           "name":  "View Transitions",
+                           "icon":  "tech:react"
+                       }
+                   ]
+    },
+    {
+        "id":  "state",
+        "title":  {
+                      "en":  "State management",
+                      "fa":  "مدیریت وضعیت"
+                  },
+        "skills":  [
+                       {
+                           "name":  "Redux",
+                           "icon":  "tech:redux"
+                       },
+                       {
+                           "name":  "Redux Toolkit",
+                           "icon":  "tech:redux"
+                       },
+                       {
+                           "name":  "Zustand",
+                           "icon":  "mark:ZUS"
+                       },
+                       {
+                           "name":  "Jotai",
+                           "icon":  "mark:JOT"
+                       },
+                       {
+                           "name":  "XState",
+                           "icon":  "tech:xstate"
+                       }
+                   ]
+    },
+    {
+        "id":  "api",
+        "title":  {
+                      "en":  "Data fetching and APIs",
+                      "fa":  "داده‌ها و ارتباط با سرور"
+                  },
+        "skills":  [
+                       {
+                           "name":  "TanStack Query",
+                           "icon":  "tech:tanstack"
+                       },
+                       {
+                           "name":  "SWR",
+                           "icon":  "tech:swr"
+                       },
+                       {
+                           "name":  "Axios",
+                           "icon":  "tech:axios"
+                       },
+                       {
+                           "name":  "Fetch API",
+                           "icon":  "mark:API"
+                       },
+                       {
+                           "name":  "GraphQL",
+                           "icon":  "tech:graphql"
+                       },
+                       {
+                           "name":  "Apollo Client",
+                           "icon":  "tech:apollographql"
+                       },
+                       {
+                           "name":  "tRPC",
+                           "icon":  "tech:trpc"
+                       },
+                       {
+                           "name":  "Socket.IO",
+                           "icon":  "tech:socketdotio"
+                       }
+                   ]
+    },
+    {
+        "id":  "forms",
+        "title":  {
+                      "en":  "Forms and validation",
+                      "fa":  "فرم‌ها و اعتبارسنجی"
+                  },
+        "skills":  [
+                       {
+                           "name":  "React Hook Form",
+                           "icon":  "tech:reacthookform"
+                       },
+                       {
+                           "name":  "Formik",
+                           "icon":  "tech:formik"
+                       },
+                       {
+                           "name":  "Zod",
+                           "icon":  "tech:zod"
+                       },
+                       {
+                           "name":  "Yup",
+                           "icon":  "mark:YUP"
+                       }
+                   ]
+    },
+    {
+        "id":  "ui",
+        "title":  {
+                      "en":  "UI and component libraries",
+                      "fa":  "کتابخانه‌های رابط کاربری"
+                  },
+        "skills":  [
+                       {
+                           "name":  "Tailwind CSS",
+                           "icon":  "tech:tailwindcss"
+                       },
+                       {
+                           "name":  "shadcn/ui",
+                           "icon":  "tech:shadcnui"
+                       },
+                       {
+                           "name":  "Radix UI",
+                           "icon":  "tech:radixui"
+                       },
+                       {
+                           "name":  "Material UI",
+                           "icon":  "tech:mui"
+                       },
+                       {
+                           "name":  "Chakra UI",
+                           "icon":  "tech:chakraui"
+                       },
+                       {
+                           "name":  "Mantine",
+                           "icon":  "tech:mantine"
+                       },
+                       {
+                           "name":  "Ant Design",
+                           "icon":  "tech:antdesign"
+                       },
+                       {
+                           "name":  "Headless UI",
+                           "icon":  "tech:headlessui"
+                       },
+                       {
+                           "name":  "React Aria",
+                           "icon":  "mark:RA"
+                       }
+                   ]
+    },
+    {
+        "id":  "styling",
+        "title":  {
+                      "en":  "Advanced styling",
+                      "fa":  "استایل‌دهی پیشرفته"
+                  },
+        "skills":  [
+                       {
+                           "name":  "Sass",
+                           "icon":  "tech:sass"
+                       },
+                       {
+                           "name":  "CSS Modules",
+                           "icon":  "tech:cssmodules"
+                       },
+                       {
+                           "name":  "Styled Components",
+                           "icon":  "tech:styledcomponents"
+                       },
+                       {
+                           "name":  "Emotion",
+                           "icon":  "mark:EM"
+                       },
+                       {
+                           "name":  "PostCSS",
+                           "icon":  "tech:postcss"
+                       }
+                   ]
+    },
+    {
+        "id":  "animation",
+        "title":  {
+                      "en":  "Animation and 3D",
+                      "fa":  "انیمیشن و گرافیک سه‌بعدی"
+                  },
+        "skills":  [
+                       {
+                           "name":  "Motion / Framer Motion",
+                           "icon":  "tech:framer"
+                       },
+                       {
+                           "name":  "GSAP",
+                           "icon":  "tech:gsap"
+                       },
+                       {
+                           "name":  "React Spring",
+                           "icon":  "mark:RS"
+                       },
+                       {
+                           "name":  "Lottie",
+                           "icon":  "tech:lottiefiles"
+                       },
+                       {
+                           "name":  "Three.js",
+                           "icon":  "tech:threedotjs"
+                       },
+                       {
+                           "name":  "React Three Fiber",
+                           "icon":  "mark:R3F"
+                       }
+                   ]
+    },
+    {
+        "id":  "charts",
+        "title":  {
+                      "en":  "Charts and visualization",
+                      "fa":  "نمودارها و نمایش داده"
+                  },
+        "skills":  [
+                       {
+                           "name":  "Recharts",
+                           "icon":  "mark:RC"
+                       },
+                       {
+                           "name":  "Chart.js",
+                           "icon":  "tech:chartdotjs"
+                       },
+                       {
+                           "name":  "D3.js",
+                           "icon":  "tech:d3"
+                       }
+                   ]
+    },
+    {
+        "id":  "testing",
+        "title":  {
+                      "en":  "Testing and quality",
+                      "fa":  "تست و کیفیت"
+                  },
+        "skills":  [
+                       {
+                           "name":  "Vitest",
+                           "icon":  "tech:vitest"
+                       },
+                       {
+                           "name":  "Jest",
+                           "icon":  "tech:jest"
+                       },
+                       {
+                           "name":  "React Testing Library",
+                           "icon":  "tech:testinglibrary"
+                       },
+                       {
+                           "name":  "Playwright",
+                           "icon":  "mark:PLA"
+                       },
+                       {
+                           "name":  "Cypress",
+                           "icon":  "tech:cypress"
+                       },
+                       {
+                           "name":  "Storybook",
+                           "icon":  "tech:storybook"
+                       },
+                       {
+                           "name":  "Mock Service Worker",
+                           "icon":  "tech:mockserviceworker"
+                       }
+                   ]
+    },
+    {
+        "id":  "backend",
+        "title":  {
+                      "en":  "Backend and database",
+                      "fa":  "بک‌اند و پایگاه داده"
+                  },
+        "skills":  [
+                       {
+                           "name":  "Node.js",
+                           "icon":  "tech:nodedotjs"
+                       },
+                       {
+                           "name":  "PostgreSQL",
+                           "icon":  "tech:postgresql"
+                       }
+                   ]
+    },
+    {
+        "id":  "tools",
+        "title":  {
+                      "en":  "Development tools",
+                      "fa":  "ابزارهای توسعه"
+                  },
+        "skills":  [
+                       {
+                           "name":  "Git",
+                           "icon":  "tech:git"
+                       },
+                       {
+                           "name":  "GitHub",
+                           "icon":  "tech:github"
+                       },
+                       {
+                           "name":  "Figma",
+                           "icon":  "tech:figma"
+                       },
+                       {
+                           "name":  "ESLint",
+                           "icon":  "tech:eslint"
+                       },
+                       {
+                           "name":  "Prettier",
+                           "icon":  "tech:prettier"
+                       },
+                       {
+                           "name":  "Biome",
+                           "icon":  "tech:biome"
+                       },
+                       {
+                           "name":  "npm",
+                           "icon":  "tech:npm"
+                       },
+                       {
+                           "name":  "pnpm",
+                           "icon":  "tech:pnpm"
+                       },
+                       {
+                           "name":  "Yarn",
+                           "icon":  "tech:yarn"
+                       },
+                       {
+                           "name":  "Turborepo",
+                           "icon":  "tech:turborepo"
+                       },
+                       {
+                           "name":  "React DevTools",
+                           "icon":  "tech:react"
+                       }
+                   ]
+    },
+    {
+        "id":  "deployment",
+        "title":  {
+                      "en":  "Deployment and DevOps",
+                      "fa":  "انتشار و عملیات توسعه"
+                  },
+        "skills":  [
+                       {
+                           "name":  "Vercel",
+                           "icon":  "tech:vercel"
+                       },
+                       {
+                           "name":  "Netlify",
+                           "icon":  "tech:netlify"
+                       },
+                       {
+                           "name":  "Docker",
+                           "icon":  "tech:docker"
+                       },
+                       {
+                           "name":  "GitHub Actions",
+                           "icon":  "tech:githubactions"
+                       }
+                   ]
+    },
+    {
+        "id":  "ai",
+        "title":  {
+                      "en":  "AI-assisted development",
+                      "fa":  "توسعه با کمک هوش مصنوعی"
+                  },
+        "skills":  [
+                       {
+                           "name":  "AI-Assisted Coding",
+                           "icon":  "mark:AI"
+                       },
+                       {
+                           "name":  "AI-Assisted Debugging",
+                           "icon":  "mark:AI"
+                       },
+                       {
+                           "name":  "Prompt Engineering",
+                           "icon":  "mark:AI"
+                       }
+                   ]
+    }
 ]

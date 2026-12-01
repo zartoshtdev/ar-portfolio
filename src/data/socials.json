@@ -1,42 +1,57 @@
 [
-  {
-    "id": "github",
-    "name": "GitHub",
-    "handle": "@your-username",
-    "url": "",
-    "description": { "en": "Code, experiments & repositories", "fa": "کدها، تجربه‌ها و مخزن‌های پروژه" },
-    "accent": "#9c80ff"
-  },
-  {
-    "id": "linkedin",
-    "name": "LinkedIn",
-    "handle": "your-profile",
-    "url": "",
-    "description": { "en": "Work, collaborations & career", "fa": "همکاری‌ها و مسیر حرفه‌ای" },
-    "accent": "#3b95e8"
-  },
-  {
-    "id": "telegram",
-    "name": "Telegram",
-    "handle": "@your-handle",
-    "url": "",
-    "description": { "en": "Say hello and stay in touch", "fa": "ارتباط و گفت‌وگو" },
-    "accent": "#46a5dc"
-  },
-  {
-    "id": "instagram",
-    "name": "Instagram",
-    "handle": "@your-handle",
-    "url": "",
-    "description": { "en": "Visual notes & creative moments", "fa": "یادداشت‌های تصویری و ایده‌های خلاقانه" },
-    "accent": "#e16491"
-  },
-  {
-    "id": "email",
-    "name": "Email",
-    "handle": "your@email.com",
-    "url": "",
-    "description": { "en": "For ideas, projects and conversations", "fa": "برای ایده‌ها، پروژه‌ها و گفت‌وگو" },
-    "accent": "#e6a45f"
-  }
+    {
+        "id":  "github",
+        "name":  "GitHub",
+        "handle":  "@zartoshtdev",
+        "url":  "https://github.com/zartoshtdev",
+        "description":  {
+                            "en":  "Code, experiments \u0026 repositories",
+                            "fa":  "کدها، تجربه‌ها و مخزن‌های پروژه"
+                        },
+        "accent":  "#9c80ff"
+    },
+    {
+        "id":  "linkedin",
+        "name":  "LinkedIn",
+        "handle":  "zartosht-amani-927951435",
+        "url":  "https://www.linkedin.com/in/zartosht-amani-927951435/",
+        "description":  {
+                            "en":  "Work, collaborations \u0026 career",
+                            "fa":  "همکاری‌ها و مسیر حرفه‌ای"
+                        },
+        "accent":  "#3b95e8"
+    },
+    {
+        "id":  "telegram",
+        "name":  "Telegram",
+        "handle":  "@Amirmoham1385",
+        "url":  "https://t.me/Amirmoham1385",
+        "description":  {
+                            "en":  "Say hello and stay in touch",
+                            "fa":  "ارتباط و گفت‌وگو"
+                        },
+        "accent":  "#46a5dc"
+    },
+    {
+        "id":  "instagram",
+        "name":  "Instagram",
+        "handle":  "@your-handle",
+        "url":  "",
+        "description":  {
+                            "en":  "Visual notes \u0026 creative moments",
+                            "fa":  "یادداشت‌های تصویری و ایده‌های خلاقانه"
+                        },
+        "accent":  "#e16491"
+    },
+    {
+        "id":  "email",
+        "name":  "Email",
+        "handle":  "amirmohammadamani6@gmail.com",
+        "url":  "mailto:amirmohammadamani6@gmail.com",
+        "description":  {
+                            "en":  "For ideas, projects and conversations",
+                            "fa":  "برای ایده‌ها، پروژه‌ها و گفت‌وگو"
+                        },
+        "accent":  "#e6a45f"
+    }
 ]

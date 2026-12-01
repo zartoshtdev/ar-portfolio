@@ -1,50 +1,83 @@
 [
   {
-    "id": "nebula-dashboard",
+    "id": "bardia-shop",
     "number": "01",
-    "sample": true,
+    "sample": false,
     "category": "web",
-    "art": "dashboard",
-    "title": { "en": "Nebula Dashboard", "fa": "داشبورد نبولا" },
-    "description": {
-      "en": "A concept for an elegant analytics workspace, where useful data meets thoughtful visual design.",
-      "fa": "یک طرح نمایشی برای داشبورد تحلیل داده، جایی که اطلاعات کاربردی و طراحی دقیق به هم می‌رسند."
-    },
-    "stack": ["React", "TypeScript", "CSS"],
-    "github": "",
-    "demo": "",
-    "image": ""
-  },
-  {
-    "id": "orbit-store",
-    "number": "02",
-    "sample": true,
-    "category": "ui",
     "art": "commerce",
-    "title": { "en": "Orbit Commerce", "fa": "فروشگاه اوربیت" },
-    "description": {
-      "en": "A storefront concept with striking product visuals and a focused shopping experience.",
-      "fa": "یک طرح نمایشی فروشگاهی با نمایش چشمگیر محصول و تجربه خرید ساده و متمرکز."
+    "title": {
+      "en": "Bardia Shop — Full-Stack E-Commerce",
+      "fa": "بردیا شاپ — فروشگاه اینترنتی فول‌استک"
     },
-    "stack": ["JavaScript", "UI Design", "CSS"],
-    "github": "",
-    "demo": "",
-    "image": ""
+    "description": {
+      "en": "A real Persian RTL beauty-store platform with a Next.js storefront, a separate admin dashboard, and a NestJS/PostgreSQL backend powering product catalog, inventory, cart and order workflows.",
+      "fa": "یک فروشگاه اینترنتی واقعی با رابط فارسی و راست‌به‌چپ؛ شامل کلاینت Next.js، پنل مدیریت مستقل و بک‌اند NestJS/PostgreSQL برای محصولات، موجودی، سبد خرید و سفارش‌ها."
+    },
+    "stack": [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "NestJS",
+      "PostgreSQL",
+      "Tailwind CSS"
+    ],
+    "github": "https://github.com/zartoshtdev/bardia-shop-client",
+    "demo": "https://bardiya.shop",
+    "image": "/assets/projects/bardia-shop/storefront.webp"
   },
-  {
-    "id": "motion-playground",
-    "number": "03",
-    "sample": true,
-    "category": "creative",
-    "art": "motion",
-    "title": { "en": "Motion Playground", "fa": "آزمایشگاه حرکت" },
-    "description": {
-      "en": "An interactive motion-study concept exploring playful transitions and expressive interfaces.",
-      "fa": "یک طرح نمایشی برای تجربه انیمیشن‌ها، انتقال‌های خلاقانه و رابط‌های تعاملی."
-    },
-    "stack": ["Animation", "JavaScript", "CSS"],
-    "github": "",
-    "demo": "",
-    "image": ""
-  }
+{
+  "id": "hamkar-team-manager",
+  "number": "02",
+  "sample": false,
+  "category": "web",
+  "art": "dashboard",
+  "title": {
+    "en": "Hamkar - Team & Project Management",
+    "fa": "همکار؛ سامانه مدیریت تیم و پروژه"
+  },
+  "description": {
+    "en": "A fully functional Persian RTL productivity workspace for managing teams, projects and tasks. Interactive Kanban, Jalali calendar, time tracking and analytics are powered by real business logic and persistent browser storage.",
+    "fa": "یک فضای کاری واقعی و تعاملی برای مدیریت تیم، پروژه‌ها و وظایف با برد کانبان، تقویم شمسی، ثبت زمان و گزارش‌های تحلیلی. اطلاعات در مرورگر ذخیره می‌شوند و پس از بارگذاری مجدد نیز باقی می‌مانند."
+  },
+  "stack": [
+    "React 19",
+    "TypeScript",
+    "Material UI",
+    "Zustand",
+    "Zod",
+    "dnd-kit",
+    "Recharts",
+    "LocalStorage"
+  ],
+  "github": "https://github.com/zartoshtdev/Hamka-Team-Manager",
+  "demo": "https://hamkar-team-manager.netlify.app/",
+  "image": "/assets/projects/hamkar/dashboard.webp"
+},
+{
+  "id": "ar-interactive-portfolio",
+  "number": "03",
+  "sample": false,
+  "category": "creative",
+  "art": "motion",
+  "title": {
+    "en": "AR - Three Worlds, One Identity",
+    "fa": "AR؛ سه دنیا، یک هویت"
+  },
+  "description": {
+    "en": "An experimental bilingual developer portfolio combining three immersive visual worlds, custom gear-shifter navigation and a handcrafted Canvas 2D platformer. A creative exploration of frontend engineering, interaction design, animation and real-time game physics.",
+    "fa": "یک پورتفولیوی تعاملی و دوزبانه با سه دنیای بصری متفاوت، دسته‌دنده اختصاصی تغییر تم و موتور بازی دوبعدی دست‌ساز. ترکیبی از مهندسی فرانت‌اند، طراحی تعاملی، انیمیشن و فیزیک بازی در زمان واقعی."
+  },
+  "stack": [
+    "React 19",
+    "TypeScript",
+    "Tailwind CSS",
+    "Vite",
+    "Canvas 2D",
+    "Game Physics",
+    "Pixel Art"
+  ],
+  "github": "https://github.com/zartoshtdev/ar-portfolio",
+  "demo": "https://phenomenal-paletas-c11d4d.netlify.app/",
+  "image": "/assets/projects/ar-portfolio/retro-game.webp"
+}
 ]
