@@ -2115,3 +2115,198 @@ html[data-theme=mario] .ar-credential-tech-text strong {
 }
 
 /* END AR CERTIFICATE V14 V2 */
+
+/* AR RESUME DOWNLOAD V15 */
+
+.ar-resume-home {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    margin-top: 15px;
+}
+
+.ar-resume-about {
+    width: 100%;
+    margin-top: 4px;
+}
+
+.ar-resume-download {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    min-height: 48px;
+    max-width: 100%;
+    padding: 11px 16px;
+    border: 1px solid var(--accent);
+    border-radius: 12px;
+    background: var(--accent);
+    color: var(--accent-contrast);
+    font-size: 13px;
+    font-weight: 800;
+    line-height: 1.5;
+    text-decoration: none;
+    transition:
+        transform .25s ease,
+        background .25s ease,
+        box-shadow .25s ease;
+}
+
+.ar-resume-download > svg {
+    flex-shrink: 0;
+}
+
+.ar-resume-download-text {
+    min-width: 0;
+}
+
+.ar-resume-format {
+    flex-shrink: 0;
+    padding: 4px 7px;
+    border: 1px solid currentColor;
+    border-radius: 5px;
+    font: 800 9px var(--font-mono);
+    white-space: nowrap;
+    opacity: .8;
+}
+
+.ar-resume-about .ar-resume-download {
+    width: 100%;
+}
+
+html[data-theme=light] .ar-resume-download {
+    background: var(--accent-strong);
+    color: #fff;
+    box-shadow: 0 7px 22px rgba(121,86,233,.19);
+}
+
+html[data-theme=github] .ar-resume-download {
+    background: #b18cff;
+    color: #160e2b;
+    border-color: #b18cff;
+    border-radius: 8px;
+}
+
+html[data-theme=mario] .ar-resume-download {
+    background: #e94c48;
+    color: #fff;
+    border: 3px solid #342b46;
+    border-radius: 2px;
+    box-shadow: 4px 4px 0 #342b46;
+    font-family: var(--font-mono);
+}
+
+html[data-theme=mario] .ar-resume-format {
+    border-radius: 0;
+}
+
+html[lang=fa] .ar-resume-download {
+    font-family: Vazirmatn, Tahoma, sans-serif;
+    letter-spacing: normal;
+    font-weight: 800;
+}
+
+@media (hover: hover) {
+    .ar-resume-download:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 10px 24px rgba(121,86,233,.23);
+    }
+
+    html[data-theme=mario] .ar-resume-download:hover {
+        transform: translate(-2px,-2px);
+        box-shadow: 6px 6px 0 #342b46;
+    }
+}
+
+@media (max-width: 620px) {
+    .ar-resume-home {
+        margin-top: 13px;
+    }
+
+    .ar-resume-download {
+        padding: 11px 13px;
+        gap: 8px;
+        font-size: 12px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .ar-resume-download {
+        transition: none;
+    }
+
+    .ar-resume-download:hover {
+        transform: none;
+    }
+}
+
+/* END AR RESUME DOWNLOAD V15 */
+
+
+/* AR RETRO HEADING CONTRAST V16 */
+/* Scope: Mario world only. */
+
+html[data-theme="mario"] .section-topline h2 {
+    color: #fff5d5 !important;
+    -webkit-text-stroke: 0.6px #342b46;
+    paint-order: stroke fill;
+
+    text-shadow:
+        -1px -1px 0 #342b46,
+         1px -1px 0 #342b46,
+        -1px  1px 0 #342b46,
+         1px  1px 0 #342b46,
+         2px  3px 0 #342b46,
+         0 0 9px rgba(27,20,43,.38);
+}
+
+/* Section eyebrow */
+
+html[data-theme="mario"] .section-topline .eyebrow {
+    color: #ffdf8e !important;
+
+    text-shadow:
+        -1px -1px 0 #342b46,
+         1px -1px 0 #342b46,
+        -1px  1px 0 #342b46,
+         1px  1px 0 #342b46,
+         2px  2px 0 #342b46;
+}
+
+/* Section counter */
+
+html[data-theme="mario"] .section-topline .item-count {
+    color: #ffdf8e !important;
+    -webkit-text-stroke: 0;
+    text-shadow:
+        -1px -1px 0 #342b46,
+         1px -1px 0 #342b46,
+        -1px  1px 0 #342b46,
+         1px  1px 0 #342b46;
+}
+
+/* Section metadata */
+
+html[data-theme="mario"] .section-topline .section-note {
+    color: #fff5d5 !important;
+
+    text-shadow:
+        -1px -1px 0 #342b46,
+         1px -1px 0 #342b46,
+        -1px  1px 0 #342b46,
+         1px  1px 0 #342b46;
+}
+
+html[data-theme="mario"] .section-topline .section-note svg {
+    color: #ffdf8e !important;
+    filter: drop-shadow(1px 1px 0 #342b46);
+}
+
+/* Persian typography */
+
+html[data-theme="mario"][lang="fa"] .section-topline h2 {
+    -webkit-text-stroke: 0.4px #342b46;
+    paint-order: stroke fill;
+}
+
+/* END AR RETRO HEADING CONTRAST V16 */
